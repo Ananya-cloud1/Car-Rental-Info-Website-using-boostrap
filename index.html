@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental Info Website</title>
+    <!-- boostrap css -->
+    <link rel="stylesheet" href="./bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <!-- boostrap cdn -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css"
+        integrity="sha512-t7Few9xlddEmgd3oKZQahkNI4dS6l80+eGEzFQiqtyVYdvcSG2D3Iub77R20BdotfRPA9caaRkg1tyaJiPmO0g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!-- css link -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-transparent" data-bs-theme="dark">
+            <div class="container">
+                <a class="navbar-brand text-white mb-0 h1" href="#"><img src="./img/logo.png" alt="logo"
+                        class="img-fluid"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 nav-menu text-center">
+                        <li class="nav-item nav1-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Vehicles</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Car Details</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contact Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Cart(0)</a>
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-light rounded-pill px-4 mt-3 mt-lg-0 d-block d-lg-inline-block">Create
+                        Account</a>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- banner -->
+        <section class="banner">
+            <div class="container">
+                <div class="row pt-5 mb-5 align-items-center">
+                    <div class="col-lg-6 text-white text-uppercase">
+                        <p class="mb-1">built to inspire</p>
+                        <h1 class="display-2 display-lg-2 fw-bold mb-3">ranger black</h1>
+                        <p class="mb-4">Lorem ipsum dolor sit amet consectetur. Aliquam aliquet enim aliquet nunc
+                            placerat dui tristique. Turpis aliquam morbi at suscipit pretium orci. </p>
+                        <a href="#"
+                            class="btn btn-outline-light rounded-pill px-4 mb-5 d-inline-flex align-items-center justify-content-between"
+                            style="width:200px;">Discover More <i class="bi bi-arrow-up-right-circle"></i></a>
+                    </div>
+                </div>
+
+                <div class="row stats text-white">
+                    <div class="stat1 text-center col-md-3 text-capitalize">
+                        <h3>50+</h3>
+                        <p>project complete</p>
+                    </div>
+                    <div class="stat1 text-center col-md-3 text-capitalize">
+                        <h3>100+</h3>
+                        <p>Expert teams</p>
+                    </div>
+                    <div class="stat1 text-center col-6 col-md-3 text-capitalize">
+                        <h3>$3.5M</h3>
+                        <p>Project value</p>
+                    </div>
+                    <div class="col-6 text-center col-md-3 text-capitalize">
+                        <h3>$3.5M</h3>
+                        <p>Project value</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- vehicles -->
+        <section class="vehicles py-5">
+            <div class="container">
+                <h2 class="mb-4">Explore All Vehicles</h2>
+                <ul class="list-unstyled d-flex flex-wrap mb-5">
+                    <li
+                        class="text-decoration-none text-dark border-bottom border-bottom border-2 border-primary pb-2 me-4">
+                        In
+                        Stock</li>
+                    <li class="text-decoration-none text-dark me-4">New Cars</li>
+                    <li class="text-decoration-none text-dark">Used Cars</li>
+                </ul>
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card border-0 rounded-4 overflow-hidden position-relative">
+                            <img src="./img/card-img1.jpg" alt="card-img1" class="card-img">
+                            <div class="card-body text-white position-absolute bottom-0 start-0  p-3 p-lg-4">
+                                <h3 class="fw-bold">C-Class – 2025</h3>
+                                <p class="small">4.0 D5 PowerPulse Momentum 5dr AWD…Geartronic Estate</p>
+                                <div class="d-flex small">
+                                    <span class="me-3">50 Miles</span>
+                                    <span class="me-3">Petrol</span>
+                                    <span>Automatic</span>
+                                </div>
+                                <h3>$150,000</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card border-0 rounded-4 overflow-hidden position-relative">
+                            <img src="./img/card-img2.jpg" alt="card-img2" class="card-img">
+                            <div class="card-body text-white position-absolute bottom-0 start-0  p-4">
+                                <h3 class="fw-bold">C-Class – 2025</h3>
+                                <p class="small">4.0 D5 PowerPulse Momentum 5dr AWD…Geartronic Estate</p>
+                                <div class="d-flex small">
+                                    <span class="me-3">50 Miles</span>
+                                    <span class="me-3">Petrol</span>
+                                    <span>Automatic</span>
+                                </div>
+                                <h3>$150,000</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 mb-4">
+                        <div class="card border-0 rounded-4 overflow-hidden position-relative">
+                            <img src="./img/card-img3.jpg" alt="card-img3" class="card-img">
+                            <div class="card-body text-white position-absolute bottom-0 start-0  p-4">
+                                <h3 class="fw-bold">C-Class – 2025</h3>
+                                <p class="small">4.0 D5 PowerPulse Momentum 5dr AWD…Geartronic Estate</p>
+                                <div class="d-flex small">
+                                    <span class="me-3">50 Miles</span>
+                                    <span class="me-3">Petrol</span>
+                                    <span>Automatic</span>
+                                </div>
+                                <h3>$150,000</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-5">
+                    <a href="#" class="btn btn-outline-dark rounded-pill px-4">View all <i
+                            class="bi bi-arrow-up-right-circle-fill ms-2"></i></a>
+                </div>
+
+            </div>
+        </section>
+        <!-- why choose  -->
+        <section class="why-choose py-5">
+            <div class="container">
+                <h2 class="mb-5 text-center text-lg-start"> Why Choose Us?</h2>
+                <div class="row align-items-center">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="mb-5">
+                            <img src="./img/feature-img1.png" alt="feature-img1" class="mb-4">
+                            <h3 class="mb-4">Special Financing Offers</h3>
+                            <p>Our stress-free finance department that can financial solutions to save you money.</p>
+                        </div>
+                        <div>
+                            <img src="./img/feature-img2.png" alt="feature-img2" class="mb-4">
+                            <h3 class="mb-4">Trusted Car Dealership</h3>
+                            <p>Our stress-free finance department that can financial solutions to save you money.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4 text-center">
+                        <img src="./img/car-img4.png" alt="car-img4" class="img-fluid w-75">
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="mb-5">
+                            <img src="./img/feature-img3.png" alt="feature-img3" class="mb-4">
+                            <h3 class="mb-4">Transparent Pricing</h3>
+                            <p>Our stress-free finance department that can financial solutions to save you money.</p>
+                        </div>
+                        <div>
+                            <img src="./img/feature-img4.png" alt="feature-img4" class="mb-4">
+                            <h3 class="mb-4">Expert Car Service</h3>
+                            <p>Our stress-free finance department that can financial solutions to save you money.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- shop car -->
+        <section class="shop-car py-5">
+            <div class="container">
+                <h2 class="mb-5">Shop Box Car Your Way</h2>
+                <ul class="list-unstyled d-flex flex-wrap mb-5">
+                    <li class="me-4 border-bottom border-bottom border-2 border-primary pb-2">New Cars For Sale</li>
+                    <li class="me-4">Used Cars For Sale</li>
+                    <li class="me-4">Browse By Type</li>
+                    <li class="me-4">Browse By Brand</li>
+                </ul>
+                <div class="row">
+                    <div class="col-6 col-md-4 col-lg mb-4">
+                        <p>Ford Cars</p>
+                        <p>Honda Cars</p>
+                        <p>Hyundai Cars</p>
+                        <p>Infiniti Cars</p>
+                        <p>Jaguar Cars</p>
+                        <p>Jeep Cars</p>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg mb-4">
+                        <p>Chrysler Cars</p>
+                        <p>Citroen Cars</p>
+                        <p>Cupra Cars</p>
+                        <p>Dacia Cars</p>
+                        <p>DS Cars</p>
+                        <p>Fiat Cars</p>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg mb-4">
+                        <p>Land Rover Cars</p>
+                        <p>Lexus Cars</p>
+                        <p>Mercedes-Benz Cars</p>
+                        <p>Mazda Cars</p>
+                        <p>MG Cars</p>
+                        <p>Kia Cars</p>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg mb-4">
+                        <p>Abarth Cars</p>
+                        <p>Romeo Cars</p>
+                        <p>Audi Cars</p>
+                        <p>Bentley Cars</p>
+                        <p>BMW Cars</p>
+                        <p>Chevrolet Cars</p>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg">
+                        <p>Mini Cars</p>
+                        <p>Mitsubishi Cars</p>
+                        <p>Nissan Cars</p>
+                        <p>Peugeot Cars</p>
+                        <p>Porsche Cars</p>
+                        <p>Renault Cars</p>
+                    </div>
+                    <div class="text-center mt-5">
+                        <a href="#" class="btn btn-outline-dark rounded-pill px-4">View all <i
+                                class="bi bi-arrow-up-right-circle-fill ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- loan -->
+        <section class="loan py-5">
+            <div class="container">
+                <div class="row align-items-center bg-dark text-white rounded-4 overflow-hidden">
+                    <div class="col-lg-6 p-0">
+                        <img src="./img/loan-img.png" alt="loan-img" class="img-fluid w-100 h-100">
+                    </div>
+                    <div class="col-lg-6 p-5">
+                        <h3 class="mb-3">Auto Loan Calculator</h3>
+                        <p class="mb-4">Use this car payment calculator to estimate monthly payments on your next new
+                            orused auto loan.</p>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <div class="bg-white text-dark rounded p-2">
+                                    <small class="d-block text-secondary">Price ($)</small>
+                                    <span>10000</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="bg-white text-dark rounded p-2">
+                                    <small class="d-block text-secondary">Price ($)</small>
+                                    <span>10000</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="bg-white text-dark rounded p-2">
+                                    <small class="d-block text-secondary">Loan term (year)</small>
+                                    <span>5</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="bg-white text-dark rounded p-2">
+                                    <small class="d-block text-secondary">Down payment</small>
+                                    <span>5000</span>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-outline-light rounded-pill w-100 mt-3">Calculate<i
+                                class="bi bi-arrow-up-right ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- browse type -->
+        <section class="browse-type py-5">
+            <div class="container">
+                <h2 class="mb-4">Browse by Type</h2>
+                <div class="row">
+                    <div class="col-lg-6 mb-4">
+                        <div class="card border-0 position-relative overflow-hidden rounded-4 h-100">
+                            <img src="./img/browse-img1.png" alt="browse-img1" class="img-fluid browse-main-img">
+                            <span class="position-absolute bottom-0 start-0 bg-white rounded-pill px-3 py-2 m-3"><img
+                                    src="./img/browse-img6.png" alt="browse-img6" class="me-3">SUV</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <div class="card border-0 position-relative overflow-hidden rounded-4">
+                            <img src="./img/browse-img2.png" alt="browse-img2" class="img-fluid browse-main-img">
+                            <span class="position-absolute bottom-0 start-0 bg-white rounded-pill px-3 py-2 m-3"><img
+                                    src="./img/browse-img7.png" alt="browse-img7" class="me-3">Sedan</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card border-0 position-relative overflow-hidden rounded-4">
+                            <img src="./img/browse-img3.png" alt="browse-img3" class="img-fluid browse-main-img">
+                            <span class="position-absolute bottom-0 start-0 bg-white rounded-pill px-3 py-2 m-3"><img
+                                    src="./img/browse-img8.png" alt="browse-img8" class="me-3">Hatchback</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card border-0 position-relative overflow-hidden rounded-4">
+                            <img src="./img/browse-img4.png" alt="browse-img4" class="img-fluid browse-main-img">
+                            <span class="position-absolute bottom-0 start-0 bg-white rounded-pill px-3 py-2 m-3"><img
+                                    src="./img/browse-img9.png" alt="browse-img9" class="me-3">Hybrid</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card border-0 position-relative overflow-hidden rounded-4">
+                            <img src="./img/browse-img5.png" alt="browse-img5" class="img-fluid browse-main-img">
+                            <span class="position-absolute bottom-0 start-0 bg-white rounded-pill px-3 py-2 m-3"><img
+                                    src="./img/browse-img10.png" alt="browse-img10" class="me-3">Coupe</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="#" class="btn btn-outline-dark rounded-pill px-4">View All <i
+                            class="bi bi-arrow-up-right-circle-fill ms-2"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- testimonial -->
+        <section class="testimonial py-5">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-start mb-5">
+                    <h2>What our customers say</h2>
+                    <p class="mb-0">Rated 4.7 / 5 based on 28,370 reviews Showing our 4 & 5 star reviews</p>
+                </div>
+                <div class="position-relative rounded-4 overflow-hidden">
+                    <img src="./img/testimonial-img.png" alt="testimonial-img">
+                    <div class="position-absolute bottom-0 start-0 w-100 p-4">
+                        <div class="row">
+                            <div class="col-lg-3 col-md-6 mb-3">
+                                <div class="bg-white rounded-4 p-3 h-100">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <div class="d-flex align-items-center">
+                                            <img src="./img/profile-img.png" alt="profile-img">
+                                            <h3 class="mb-0">Ali Tufan</h3>
+                                        </div>
+                                        <div><img src="./img/Background-img.png" alt="Background-img">
+                                            <small>Verified</small>
+                                        </div>
+                                    </div>
+                                    <img src="./img/stars-img.png" alt="stars-img">
+                                    <h4>Sales process was simple and easy</h4>
+                                    <p class="small mb-0">Sales process was simple and easy.
+                                        Maximillion was friendly and I didn’t feel...</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 mb-3">
+                                <div class="bg-white rounded-4 p-3 h-100">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <div class="d-flex align-items-center">
+                                            <img src="./img/profile-img.png" alt="profile-img">
+                                            <h3 class="mb-0">Ali Tufan</h3>
+                                        </div>
+                                        <div><img src="./img/Background-img.png" alt="Background-img">
+                                            <small>Verified</small>
+                                        </div>
+                                    </div>
+                                    <img src="./img/stars-img.png" alt="stars-img">
+                                    <h4>Sales process was simple and easy</h4>
+                                    <p class="small mb-0">Sales process was simple and easy.
+                                        Maximillion was friendly and I didn’t feel...</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 mb-3">
+                                <div class="bg-white rounded-4 p-3 h-100">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <div class="d-flex align-items-center">
+                                            <img src="./img/profile-img.png" alt="profile-img">
+                                            <h3 class="mb-0">Ali Tufan</h3>
+                                        </div>
+                                        <div><img src="./img/Background-img.png" alt="Background-img">
+                                            <small>Verified</small>
+                                        </div>
+                                    </div>
+                                    <img src="./img/stars-img.png" alt="stars-img">
+                                    <h4>Sales process was simple and easy</h4>
+                                    <p class="small mb-0">Sales process was simple and easy.
+                                        Maximillion was friendly and I didn’t feel...</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 mb-3">
+                                <div class="bg-white rounded-4 p-3 h-100">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <div class="d-flex align-items-center">
+                                            <img src="./img/profile-img.png" alt="profile-img">
+                                            <h3 class="mb-0">Ali Tufan</h3>
+                                        </div>
+                                        <div><img src="./img/Background-img.png" alt="Background-img">
+                                            <small>Verified</small>
+                                        </div>
+                                    </div>
+                                    <img src="./img/stars-img.png" alt="stars-img">
+                                    <h4>Sales process was simple and easy</h4>
+                                    <p class="small mb-0">Sales process was simple and easy.
+                                        Maximillion was friendly and I didn’t feel...</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="#" class="btn btn-light bg-transparent border-0 rounded-circle me-2"><i
+                            class="bi bi-chevron-left"></i></a>
+                    <a href="#" class="btn btn-light bg-transparent border-0 rounded-circle"><i
+                            class="bi bi-chevron-right"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- team -->
+        <section class="team py-5">
+            <div class="container">
+                <div class="mb-4 text-center text-lg-start">
+                    <h2>Our Team</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
+                        <div class="team-card">
+                            <img src="./img/team-img1.jpg.png" alt="team-img1" class="img-fluid rounded-4 w-100">
+                            <h3 class="mt-3 mb-1">Courtney Henry</h3>
+                            <p>Development Manager</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
+                        <div class="team-card">
+                            <img src="./img/team-img2.png" alt="team-img2" class="img-fluid rounded-4 w-100">
+                            <h3 class="mt-3 mb-1">Jerome Bell</h3>
+                            <p>Software Tester</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
+                        <div class="team-card h-100 text-center">
+                            <img src="./img/team-img3.png" alt="team-img3" class="img-fluid rounded-4 w-100">
+                            <h3 class="mt-3 mb-1">Jerome Bell</h3>
+                            <p>Software Tester</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="#" class="btn btn-outline-dark rounded-pill px-4">View All <i
+                            class="bi bi-arrow-up-right-circle-fill ms-2"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- Blog -->
+        <section class="blog py-5">
+            <div class="container">
+                <h2 class="mb-5">Latest Blog Posts</h2>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card border rounded-4 p-3 h-100">
+                            <div class="position-relative">
+                                <img src="./img/blog-img1.png" alt="blog-img1" class="img-fluid w-100">
+                                <span
+                                    class="badge bg-light text-dark position-absolute top-0 start-0 m-3">Exterior</span>
+                            </div>
+                            <div class="card-body1 px-0">
+                                <div class="d-flex mb-3 mt-3">
+                                    <span class="me-4">Admin</span>
+                                    <span>November 22, 2023</span>
+                                </div>
+                                <h3>BMW X5 Gold 2024 Sport Review: Light on Sport</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card border rounded-4 p-3 h-100">
+                            <div class="position-relative">
+                                <img src="./img/blog-img2.png" alt="blog-img2" class="img-fluid w-100">
+                                <span
+                                    class="badge bg-light text-dark position-absolute top-0 start-0 m-3">Exterior</span>
+                            </div>
+                            <div class="card-body1 px-0">
+                                <div class="d-flex mb-3 mt-3">
+                                    <span class="me-4">Admin</span>
+                                    <span>November 22, 2023</span>
+                                </div>
+                                <h3>BMW X5 Gold 2024 Sport Review: Light on Sport</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
+                        <div class="card border rounded-4 p-3 h-100">
+                            <div class="position-relative">
+                                <img src="./img/blog-img3.png" alt="blog-img3" class="img-fluid w-100">
+                                <span
+                                    class="badge bg-light text-dark position-absolute top-0 start-0 m-3">Exterior</span>
+                            </div>
+                            <div class="card-body1 px-0">
+                                <div class="d-flex flex-wrap mb-3 mt-3">
+                                    <span class="me-4">Admin</span>
+                                    <span>November 22, 2023</span>
+                                </div>
+                                <h3>BMW X5 Gold 2024 Sport Review: Light on Sport</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="#" class="btn btn-outline-dark rounded-pill px-4">View All <i
+                            class="bi bi-arrow-up-right-circle-fill ms-3"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- promo banner -->
+        <section class="promo-banner">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 text-white text-center text-lg-start">
+                        <h2 class="display-6 display-lg-4 fw-light mb-4">We make finding the
+                            right car simple</h2>
+                        <a href="#" class="btn btn-success rounded-pill px-4 py-2">Find Out More <i
+                                class="bi bi-arrow-up-right ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- join carhut -->
+        <section class="join-carhut py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 text-center text-lg-start mb-4 mb-lg-0">
+                        <h3 class="fw-bold mb-2">Join CarHut</h3>
+                        <p class="text-muted mb-0">Receive pricing updates, shopping tips & more!</p>
+                    </div>
+                    <div class="col-lg-6 d-flex justify-content-center justify-content-lg-end">
+
+                        <form>
+                            <div class="d-flex align-items-center border rounded-pill overflow-hidden w-100 w-lg-auto">
+                                <input type="email" name="email" class="form-control border-0"
+                                    placeholder="Your email address">
+                                <input type="submit" class="btn btn-dark rounded-pill px-4" value="Sign Up">
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- brands -->
+        <section class="brands py-5">
+            <div class="container">
+                <div
+                    class="d-flex flex-column flex-md-row justify-content-between align-items-center mb-5 text-center text-md-start">
+                    <h2 class="mb-3 mb-md-0">Explore Our Premium Brands</h2>
+                    <a href="#" class="btn btn-outline-dark rounded-pill px-4">Show all Brands <i
+                            class="bi bi-arrow-up-right-circle-fill ms-2"></i></a>
+                </div>
+                <div class="row text-center align-items-center g-4">
+                    <div class="col-6 col-md-4 col-lg-2 mb-4">
+                        <img src="./img/brand-img1.png" alt="brand-img1" class="img-fluid mb-3">
+                        <p class="mb-0">Audi</p>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2 mb-4">
+                        <img src="./img/brand-img2.png" alt="brand-img2" class="img-fluid mb-3">
+                        <p class="mb-0">BMW</p>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2 mb-4">
+                        <img src="./img/brand-img3.png" alt="brand-img3" class="img-fluid mb-3">
+                        <p class="mb-0">Ford</p>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2 mb-4">
+                        <img src="./img/brand-img4.png" alt="brand-img4" class="img-fluid mb-3">
+                        <p class="mb-0">Mercedes Benz</p>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2 mb-4">
+                        <img src="./img/brand-img5.png" alt="brand-img5" class="img-fluid mb-3">
+                        <p class="mb-0">Peugeot</p>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-2 mb-4">
+                        <img src="./img/brand-img6.png" alt="brand-img6" class="img-fluid mb-3">
+                        <p class="mb-0">Volkswagen</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row text-center text-lg-start mb-5 gy-4">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <img src="./img/footer-logo.png" alt="footer-logo">
+                </div>
+                <div
+                    class="col-lg-3 col-md-6 mb-4 d-flex align-items-start justify-content-center justify-content-lg-start">
+                    <div class="me-3">
+                        <img src="./img/footer-icon1.png" alt="footer-icon1">
+                    </div>
+                    <div>
+                        <span class="mb-1">Address</span>
+                        <p class="mb-0">Oxford Ave. Cary, NC 27511</p>
+                    </div>
+                </div>
+                <div
+                    class="col-lg-3 col-md-6 mb-4 d-flex align-items-start justify-content-center justify-content-lg-start">
+                    <div class="me-3">
+                        <img src="./img/footer-icon2.png" alt="footer-icon2">
+                    </div>
+                    <div>
+                        <span class="mb-1">Email </span>
+                        <p class="mb-0">nwiger@yahoo.com</p>
+                    </div>
+                </div>
+                <div
+                    class="col-lg-3 col-md-6 mb-4 d-flex align-items-start justify-content-center justify-content-lg-start">
+                    <div class="me-3">
+                        <img src="./img/footer-icon3.png" alt="footer-icon3">
+                    </div>
+                    <div>
+                        <span class="mb-1">Phone </span>
+                        <p class="mb-0">+537 547-6401</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="row gy-4 pb-5">
+                <div class="col-lg-4 col-md-12 mb-4">
+                    <p class="text-light small1">Lorem ipsum dolor sit amet consectetur. Nec magna non egestas
+                        in. Enim habitant habitant id nec maecenas.
+                    </p>
+                    <div class="d-flex justify-content-center justify-content-lg-start mt-4 icon">
+                        <a href="#" class="text-white icon1 me-3"><i class="bi bi-google"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 col-6 mb-4">
+                    <span class="heading">Vehicles</span>
+                    <ul class="list-unstyled text-capitalize">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">about us</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">contact us</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">gallery</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">blog</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">f.A.Q</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 col-6 mb-4">
+                    <span class="heading">Vehicles</span>
+                    <ul class="list-unstyled text-capitalize">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">about us</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">contact us</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">gallery</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">blog</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">f.A.Q</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="ms-lg-auto text-center text-lg-start text1">
+                        <span class="heading1 mb-3">Download App</span>
+                        <div class="download-btn mb-3">
+                            <i class="bi bi-apple me-3"></i>
+                            <div>
+                                <p class="mb-0 small">Download on the</p>
+                                <span>APP Store</span>
+                            </div>
+                        </div>
+                        <div class="download-btn">
+                            <i class="bi bi-google-play me-3"></i>
+                            <div>
+                                <p class="mb-0 small">GET IT ON</p>
+                                <span>Google play</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-top border-secondary py-3">
+            <div class="container">
+
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start">
+                        © 2025 <a href="#" class="text-decoration-none">exemple.com.</a> All rights reserved.
+                    </div>
+                    <div class="col-md-6 position-relative text-center text-md-start">
+                        <a href="#" class="text-white text-decoration-none text-capitalize me-3">terms & conditions</a>
+                        <a href="#" class="text-white text-decoration-none me-3">*</a>
+                        <a href="#" class="text-white text-decoration-none text-capitalize">privacy notice</a>
+                        <a href="#" class="arrow-btn text-white position-absolute end-0 top-50 translate-middle-y">
+                            <i class="bi bi-arrow-up"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <!-- popper js cdn -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"
+        integrity="sha512-2rNj2KJ+D8s1ceNasTIex6z4HWyOnEYLVC3FigGOmyQCZc2eBXKgOxQmo3oKLHyfcj53uz4QMsRCWNbLd32Q1g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <!-- boostrap js -->
+    <script src="./bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
